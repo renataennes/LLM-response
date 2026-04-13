@@ -146,4 +146,4 @@ Python 3.10+. Standard library only. No `pip install` required.
 **Renata Araujo E.** · Data Analyst & AI Model Evaluator 🚀 · Lisbon, Portugal  
 EN–PT bilingual · RLHF annotation · Hallucination detection · LLM evaluation
 
-*Part of a two-project series on AI evaluation. See also: [Hallucination-evaluator](https://github.com/renataennes/LLM-response)*
+*Part of a two-project series on AI evaluation. See also: [Hallucination-evaluator](https://github.com/renataennes/Hallucination_evaluator)*
